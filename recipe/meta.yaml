@@ -1,5 +1,5 @@
 {% set name = "foxes-opt" %}
-{% set version = "0.9.2" %}
+{% set version = "0.9.3" %}
 
 package:
   name: {{ name|lower }}
@@ -7,7 +7,7 @@ package:
 
 source:
   url: https://github.com/FraunhoferIWES/foxes-opt/archive/v{{ version }}.tar.gz
-  sha256: 23e7c6b50cd2b700c32aa33fd348b79b2d2c4c7ab9adbc1e3fe1e2d01cd757fb
+  sha256: d410985adb4b470d24979351d36ec279e969546564feac8e91f7ae610e403d0d
 
 build:
   noarch: python
